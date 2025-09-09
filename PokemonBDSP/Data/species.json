@@ -1,0 +1,248 @@
+[
+  {
+    "Dex": 387,
+    "Id": "turtwig",
+    "Name": "Turtwig",
+    "Types": [ "Grass" ],
+    "BaseStats": {
+      "HP": 55,
+      "Attack": 68,
+      "Defense": 64,
+      "SpAttack": 45,
+      "SpDefense": 55,
+      "Speed": 31
+    },
+    "Abilities": [ "overgrow" ],
+    "HiddenAbility": "shell-armor",
+    "EVYield": {
+      "HP": 0,
+      "Attack": 0,
+      "Defense": 0,
+      "SpAttack": 0,
+      "SpDefense": 0,
+      "Speed": 0
+    },
+    "WeightKg": 10.2,
+    "Learnset": {
+      "LevelUp": [
+        {
+          "Level": 1,
+          "MoveId": "tackle"
+        },
+        {
+          "Level": 9,
+          "MoveId": "razor-leaf"
+        }
+      ],
+      "Machines": [],
+      "EggMoves": []
+    }
+  },
+  {
+    "Dex": 390,
+    "Id": "chimchar",
+    "Name": "Chimchar",
+    "Types": [ "Fire" ],
+    "BaseStats": {
+      "HP": 44,
+      "Attack": 58,
+      "Defense": 44,
+      "SpAttack": 58,
+      "SpDefense": 44,
+      "Speed": 61
+    },
+    "Abilities": [ "blaze" ],
+    "HiddenAbility": "iron-fist",
+    "EVYield": {
+      "HP": 0,
+      "Attack": 0,
+      "Defense": 0,
+      "SpAttack": 0,
+      "SpDefense": 0,
+      "Speed": 0
+    },
+    "WeightKg": 6.2,
+    "Learnset": {
+      "LevelUp": [
+        {
+          "Level": 1,
+          "MoveId": "scratch"
+        },
+        {
+          "Level": 7,
+          "MoveId": "ember"
+        }
+      ],
+      "Machines": [],
+      "EggMoves": []
+    }
+  },
+  {
+    "Dex": 393,
+    "Id": "piplup",
+    "Name": "Piplup",
+    "Types": [ "Water" ],
+    "BaseStats": {
+      "HP": 53,
+      "Attack": 51,
+      "Defense": 53,
+      "SpAttack": 61,
+      "SpDefense": 56,
+      "Speed": 40
+    },
+    "Abilities": [ "torrent" ],
+    "HiddenAbility": "defiant",
+    "EVYield": {
+      "HP": 0,
+      "Attack": 0,
+      "Defense": 0,
+      "SpAttack": 0,
+      "SpDefense": 0,
+      "Speed": 0
+    },
+    "WeightKg": 5.2,
+    "Learnset": {
+      "LevelUp": [
+        {
+          "Level": 1,
+          "MoveId": "pound"
+        },
+        {
+          "Level": 7,
+          "MoveId": "water-gun"
+        }
+      ],
+      "Machines": [],
+      "EggMoves": []
+    }
+  },
+  {
+    "Dex": 396,
+    "Id": "starly",
+    "Name": "Starly",
+    "Types": [ "Normal", "Flying" ],
+    "BaseStats": {
+      "HP": 40,
+      "Attack": 55,
+      "Defense": 30,
+      "SpAttack": 30,
+      "SpDefense": 30,
+      "Speed": 60
+    },
+    "Abilities": [ "keen-eye" ],
+    "HiddenAbility": "reckless",
+    "EVYield": {
+      "HP": 0,
+      "Attack": 0,
+      "Defense": 0,
+      "SpAttack": 0,
+      "SpDefense": 0,
+      "Speed": 0
+    },
+    "WeightKg": 2.0,
+    "Learnset": {
+      "LevelUp": [
+        {
+          "Level": 1,
+          "MoveId": "tackle"
+        },
+        {
+          "Level": 5,
+          "MoveId": "quick-attack"
+        },
+        {
+          "Level": 9,
+          "MoveId": "wing-attack"
+        }
+      ],
+      "Machines": [],
+      "EggMoves": []
+    }
+  },
+  {
+    "Dex": 399,
+    "Id": "bidoof",
+    "Name": "Bidoof",
+    "Types": [ "Normal" ],
+    "BaseStats": {
+      "HP": 59,
+      "Attack": 45,
+      "Defense": 40,
+      "SpAttack": 35,
+      "SpDefense": 40,
+      "Speed": 31
+    },
+    "Abilities": [ "simple", "unaware" ],
+    "HiddenAbility": "moody",
+    "EVYield": {
+      "HP": 0,
+      "Attack": 0,
+      "Defense": 0,
+      "SpAttack": 0,
+      "SpDefense": 0,
+      "Speed": 0
+    },
+    "WeightKg": 20.0,
+    "Learnset": {
+      "LevelUp": [
+        {
+          "Level": 1,
+          "MoveId": "tackle"
+        },
+        {
+          "Level": 5,
+          "MoveId": "growl"
+        }
+      ],
+      "Machines": [],
+      "EggMoves": []
+    }
+  },
+  {
+    "Dex": 403,
+    "Id": "shinx",
+    "Name": "Shinx",
+    "Types": [ "Electric" ],
+    "BaseStats": {
+      "HP": 45,
+      "Attack": 65,
+      "Defense": 34,
+      "SpAttack": 40,
+      "SpDefense": 34,
+      "Speed": 45
+    },
+    "Abilities": [ "rivalry", "intimidate" ],
+    "HiddenAbility": "guts",
+    "EVYield": {
+      "HP": 0,
+      "Attack": 0,
+      "Defense": 0,
+      "SpAttack": 0,
+      "SpDefense": 0,
+      "Speed": 0
+    },
+    "WeightKg": 9.5,
+    "Learnset": {
+      "LevelUp": [
+        {
+          "Level": 1,
+          "MoveId": "tackle"
+        },
+        {
+          "Level": 5,
+          "MoveId": "leer"
+        },
+        {
+          "Level": 9,
+          "MoveId": "bite"
+        },
+        {
+          "Level": 13,
+          "MoveId": "spark"
+        }
+      ],
+      "Machines": [],
+      "EggMoves": []
+    }
+  }
+]

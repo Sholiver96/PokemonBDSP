@@ -1,0 +1,146 @@
+[
+  {
+    "Id": "hardy",
+    "Name": "Hardy",
+    "Increased": null,
+    "Decreased": null
+  },
+  {
+    "Id": "docile",
+    "Name": "Docile",
+    "Increased": null,
+    "Decreased": null
+  },
+  {
+    "Id": "serious",
+    "Name": "Serious",
+    "Increased": null,
+    "Decreased": null
+  },
+  {
+    "Id": "bashful",
+    "Name": "Bashful",
+    "Increased": null,
+    "Decreased": null
+  },
+  {
+    "Id": "quirky",
+    "Name": "Quirky",
+    "Increased": null,
+    "Decreased": null
+  },
+  {
+    "Id": "lonely",
+    "Name": "Lonely",
+    "Increased": "Attack",
+    "Decreased": "Defense"
+  },
+  {
+    "Id": "brave",
+    "Name": "Brave",
+    "Increased": "Attack",
+    "Decreased": "Speed"
+  },
+  {
+    "Id": "adamant",
+    "Name": "Adamant",
+    "Increased": "Attack",
+    "Decreased": "SpAttack"
+  },
+  {
+    "Id": "naughty",
+    "Name": "Naughty",
+    "Increased": "Attack",
+    "Decreased": "SpDefense"
+  },
+  {
+    "Id": "bold",
+    "Name": "Bold",
+    "Increased": "Defense",
+    "Decreased": "Attack"
+  },
+  {
+    "Id": "relaxed",
+    "Name": "Relaxed",
+    "Increased": "Defense",
+    "Decreased": "Speed"
+  },
+  {
+    "Id": "impish",
+    "Name": "Impish",
+    "Increased": "Defense",
+    "Decreased": "SpAttack"
+  },
+  {
+    "Id": "lax",
+    "Name": "Lax",
+    "Increased": "Defense",
+    "Decreased": "SpDefense"
+  },
+  {
+    "Id": "timid",
+    "Name": "Timid",
+    "Increased": "Speed",
+    "Decreased": "Attack"
+  },
+  {
+    "Id": "hasty",
+    "Name": "Hasty",
+    "Increased": "Speed",
+    "Decreased": "Defense"
+  },
+  {
+    "Id": "jolly",
+    "Name": "Jolly",
+    "Increased": "Speed",
+    "Decreased": "SpAttack"
+  },
+  {
+    "Id": "naive",
+    "Name": "Naive",
+    "Increased": "Speed",
+    "Decreased": "SpDefense"
+  },
+  {
+    "Id": "modest",
+    "Name": "Modest",
+    "Increased": "SpAttack",
+    "Decreased": "Attack"
+  },
+  {
+    "Id": "mild",
+    "Name": "Mild",
+    "Increased": "SpAttack",
+    "Decreased": "Defense"
+  },
+  {
+    "Id": "quiet",
+    "Name": "Quiet",
+    "Increased": "SpAttack",
+    "Decreased": "Speed"
+  },
+  {
+    "Id": "rash",
+    "Name": "Rash",
+    "Increased": "SpAttack",
+    "Decreased": "SpDefense"
+  },
+  {
+    "Id": "calm",
+    "Name": "Calm",
+    "Increased": "SpDefense",
+    "Decreased": "Attack"
+  },
+  {
+    "Id": "gentle",
+    "Name": "Gentle",
+    "Increased": "SpDefense",
+    "Decreased": "Defense"
+  },
+  {
+    "Id": "sassy",
+    "Name": "Sassy",
+    "Increased": "SpDefense",
+    "Decreased": "SpAttack"
+  }
+]
